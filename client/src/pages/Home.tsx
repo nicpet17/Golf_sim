@@ -12,25 +12,34 @@ export default function Home() {
       <Navigation />
 
       {/* Hero Section */}
-      <section className="pt-32 pb-20 bg-muted/30">
+      <section className="pt-32 pb-20 bg-primary">
         <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-4xl md:text-6xl font-display mb-6 tracking-tight text-primary">
-              Velkommen til <span className="text-secondary italic">Pensum</span> Golfsimulator
-            </h1>
-            <p className="text-lg md:text-xl text-primary/70 mb-10 font-light leading-relaxed">
-              Eksklusiv tilgang for ansatte. Perfeksjoner svingen med Trackman 4-teknologi.
-            </p>
-            
-            <a 
-              href={bookingUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-10 py-4 bg-secondary text-white rounded font-medium tracking-wide hover:opacity-90 transition-all duration-300 shadow-md"
-            >
-              Gå til Booking
-              <ArrowRight className="w-5 h-5" />
-            </a>
+          <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div className="text-left">
+              <h1 className="text-4xl md:text-5xl font-display mb-6 tracking-tight text-white">
+                Velkommen til <span className="text-secondary italic">Pensum</span> Golfsimulator
+              </h1>
+              <p className="text-lg text-white/70 mb-10 font-light leading-relaxed">
+                Eksklusiv tilgang for ansatte.
+              </p>
+              
+              <a 
+                href={bookingUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-10 py-4 bg-secondary text-white rounded font-medium tracking-wide hover:opacity-90 transition-all duration-300 shadow-md"
+              >
+                Gå til Booking
+                <ArrowRight className="w-5 h-5" />
+              </a>
+            </div>
+            <div className="relative rounded-lg overflow-hidden shadow-2xl">
+              <img 
+                src="https://images.unsplash.com/photo-1591491640784-3232eb18e47b?q=80&w=2574&auto=format&fit=crop" 
+                alt="Pensum Golfsimulator" 
+                className="w-full h-full object-cover aspect-video"
+              />
+            </div>
           </div>
         </div>
       </section>

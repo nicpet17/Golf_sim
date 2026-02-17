@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Link, useLocation } from "wouter";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import logo from "@assets/Pensum_Golfsimulator_1771311517148.png";
+import logo from "@assets/Pensum_Golfsimulator-3_1771312004531.png";
 
 export function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
