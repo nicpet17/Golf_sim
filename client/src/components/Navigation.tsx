@@ -19,7 +19,6 @@ export function Navigation() {
 
   const navLinks = [
     { name: "Hjem", href: "/" },
-    { name: "Om Simulatoren", href: "/#om" },
     { name: "Kalibrering", href: "/#kalibrering" },
     { name: "Regler", href: "/#regler" },
   ];

@@ -6,19 +6,19 @@
 
 :root {
   /* Pensum Group inspired palette */
-  --background: 0 0% 100%;       /* White */
-  --foreground: 222 47% 11%;     /* Dark Navy */
+  --background: 0 0% 100%;       /* White: #FFFFFF */
+  --foreground: 226 71% 12%;     /* Dyp Blåsort: #0d2841 */
   
-  --primary: 222 47% 11%;        /* Dark Navy Main */
+  --primary: 226 71% 12%;        /* Dyp Blåsort: #0d2841 */
   --primary-foreground: 0 0% 100%;
   
-  --secondary: 35 35% 51%;       /* Copper/Bronze Accent (approx #b08d55) */
+  --secondary: 17 56% 62%;       /* Kobber: #d3826a */
   --secondary-foreground: 0 0% 100%;
   
-  --muted: 210 40% 96.1%;
-  --muted-foreground: 215.4 16.3% 46.9%;
+  --muted: 60 4% 91%;            /* Grå (Cool Grey 2): #D0D0CE */
+  --muted-foreground: 215 16% 47%;
   
-  --accent: 35 35% 51%;          /* Copper */
+  --accent: 201 36% 49%;         /* Mellomblå: #4f8aa9 */
   --accent-foreground: 0 0% 100%;
   
   --destructive: 0 84.2% 60.2%;
