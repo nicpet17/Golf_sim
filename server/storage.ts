@@ -8,6 +8,10 @@ export interface IStorage {
 
 export class DatabaseStorage implements IStorage {
   async getAnnouncements(): Promise<Announcement[]> {
+    if (!db) {
+      return [];
+    }
+
     return await db.select().from(announcements);
   }
 }

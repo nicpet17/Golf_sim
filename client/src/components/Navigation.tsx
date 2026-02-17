@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Link, useLocation } from "wouter";
+import { Link } from "wouter";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import logo from "@assets/Pensum_Golfsimulator-3_1771312004531.png";
@@ -7,7 +7,6 @@ import logo from "@assets/Pensum_Golfsimulator-3_1771312004531.png";
 export function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const [location] = useLocation();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -19,8 +18,9 @@ export function Navigation() {
 
   const navLinks = [
     { name: "Hjem", href: "/" },
-    { name: "Kalibrering", href: "/#kalibrering" },
-    { name: "Regler", href: "/#regler" },
+    { name: "Info", href: "/#informasjon" },
+    { name: "Veiledning", href: "/#veiledning" },
+    { name: "Etter bruk", href: "/#etter-bruk" },
   ];
 
   const bookingUrl = "https://booking-suite--1390vollen.replit.app/login";
@@ -28,7 +28,9 @@ export function Navigation() {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? "py-4 glass-nav shadow-sm" : "py-6 bg-transparent"
+        scrolled
+          ? "py-2.5 bg-primary/90 backdrop-blur-md shadow-sm border-b border-white/10"
+          : "py-4 bg-primary/70 backdrop-blur-sm"
       }`}
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
@@ -37,7 +39,7 @@ export function Navigation() {
             <img 
               src={logo} 
               alt="Pensum Golfsimulator" 
-              className="h-12 w-auto object-contain" 
+              className="h-20 md:h-24 w-auto object-contain" 
             />
           </div>
         </Link>
@@ -48,7 +50,7 @@ export function Navigation() {
             <a
               key={link.name}
               href={link.href}
-              className="text-sm font-medium text-primary/80 hover:text-secondary transition-colors uppercase tracking-wider"
+              className="text-sm font-medium text-white hover:text-white/80 transition-colors uppercase tracking-wider"
             >
               {link.name}
             </a>
@@ -57,7 +59,7 @@ export function Navigation() {
             href={bookingUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="px-6 py-2.5 bg-primary text-white text-sm font-medium rounded hover:bg-secondary transition-colors duration-300 uppercase tracking-wide"
+            className="px-6 py-2.5 bg-white text-primary text-sm font-medium rounded hover:bg-white/90 transition-colors duration-300 uppercase tracking-wide"
           >
             Book Tid
           </a>
@@ -65,7 +67,7 @@ export function Navigation() {
 
         {/* Mobile Toggle */}
         <button
-          className="md:hidden text-primary z-50 p-2"
+          className="md:hidden text-white z-50 p-2"
           onClick={() => setIsOpen(!isOpen)}
         >
           {isOpen ? <X size={24} /> : <Menu size={24} />}
